@@ -10,4 +10,8 @@
 
 ## Ejecutar Webpack
 `npm run dev`
+
+## Limpiar configuraciones
+`php artisan config:clear`
+`php artisan config:cache`
  
